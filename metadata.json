@@ -1,0 +1,5 @@
+{
+  "name": "KushagraGPT",
+  "description": "A powerful AI assistant with a clean and modern interface.",
+  "requestFramePermissions": ["camera"]
+}
